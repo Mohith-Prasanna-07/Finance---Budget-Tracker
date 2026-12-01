@@ -1,0 +1,19 @@
+# SAFETY: ignore EVERYTHING by default. Only the files explicitly allowed below can ever be committed,
+# so bank statements, CSV exports, backups and any other personal file stay out of git even if you add them to this folder.
+*
+
+# ---- allowed (public, contains no personal data) ----
+!.gitignore
+!README.md
+!budget-tracker.html
+!daily-log-phone.html
+!pdf_to_csv.py
+!phone-site/
+!phone-site/index.html
+!phone-site/log.html
+!phone-site/tool.html
+
+# ---- explicitly never (belt and braces; these are also covered by "*" above) ----
+*.pdf
+*.csv
+*.json
